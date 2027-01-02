@@ -1,0 +1,30 @@
+{
+  "id": "io.element.desktop.orivon-port",
+  "name": "Element",
+  "domain": "element.orivonstack.eth",
+  "build": {
+    "command": "pnpm run build && rm -rf webapp/decoder-ring && cp ../desktop/element.io/release/config.json webapp/config.json",
+    "output": "webapp"
+  },
+  "out": "dist-orivon",
+  "capabilities": {
+    "net": {
+      "https": {
+        "connect": [
+          "*:*"
+        ]
+      }
+    },
+    "media": {
+      "camera": true,
+      "microphone": true,
+      "screen": true
+    }
+  },
+  "gate": {
+    "title": "Element",
+    "description": "Secure messaging over Matrix",
+    "address": "element.orivonstack.eth"
+  },
+  "ipns": "k51qzi5uqu5diqloayyi8qyovpykwr5hi3yiqd3buutb697ldlkry0da5442zf"
+}
